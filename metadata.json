@@ -1,0 +1,6 @@
+{
+  "name": "DapurNusantara",
+  "description": "Landing Page Premium UMKM Frozen Food Rumahan Favorit Keluarga Indonesia - Praktis, Halal, dan Tanpa Pengawet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
